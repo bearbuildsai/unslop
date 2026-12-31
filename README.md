@@ -1,8 +1,24 @@
 # Unslop
 
-A small text file that tells Claude how to stop making your Roblox game look like every other AI game.
+A skill that tells Claude how to stop making your Roblox game look like every other AI game.
 
-There is no code in it. Open [unslop/SKILL.md](unslop/SKILL.md) and read it first. It takes a minute.
+There is no code in it, it's all text. Open [unslop/SKILL.md](unslop/SKILL.md) and read it first. It takes a few minutes.
+
+## What's in it
+
+[SKILL.md](unslop/SKILL.md) has the steps. Claude reads it every time. The guides are for one kind of job each, and Claude only opens the one it needs:
+
+| Guide | What it helps with |
+|---|---|
+| [Models](unslop/guide/models.md) | Buildings that aren't a box with a sign on it |
+| [Maps and rooms](unslop/guide/maps-and-rooms.md) | Streets, islands, and rooms that look empty |
+| [Light and color](unslop/guide/light-and-color.md) | Flat light, lamps at noon, purple everywhere |
+| [Menus](unslop/guide/menus.md) | Shops where you don't know what to press |
+| [Signs](unslop/guide/signs.md) | Text you can read from across the street |
+| [Motion and sound](unslop/guide/motion-and-sound.md) | Effects, doors, gates, sounds |
+| [How to check](unslop/guide/how-to-check.md) | Finding flicker and floating things, and taking honest pictures |
+
+Most of it comes from things I got wrong in my own games.
 
 ## Add it to your game
 
@@ -12,10 +28,18 @@ You need Claude Code. It's in the Claude desktop app, in the **Code** part.
 2. Paste this and send it:
 
 ```text
-Add the skill from https://github.com/bearbuildsai/unslop to this project. Put unslop/SKILL.md in .claude/skills/unslop/SKILL.md and make a folder called "notes". Show me the skill before you save it.
+Add the skill from https://github.com/bearbuildsai/unslop to this project. Copy the unslop folder that is inside the repo (the one with SKILL.md and guide in it) to .claude/skills/unslop. Make a folder called "notes" in the main folder of my project. Show me the skill before you save it.
 ```
 
 3. Start a new chat. Claude opens the skill by itself when you ask for something a player can see. You can also type `/unslop`.
+
+## Use it on a game you already have
+
+```text
+/unslop Look at my map from where players spawn. Don't change anything yet. Tell me what looks like slop, worst first.
+```
+
+You get a list, and you pick what to fix.
 
 ## Write your own notes
 
